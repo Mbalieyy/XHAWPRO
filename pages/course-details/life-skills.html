@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Skills Course - Empowering the Nation</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+        .course-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .feature-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .benefits-list {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin: 30px 0;
+        }
+        
+        .enrollment-info {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+        }
+        
+        .module-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .module-card {
+            background: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--secondary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                      <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="../../img/empower logo.jpeg" alt="Empowering Nation Logo">
+                </div>
+                <div class="logo-text">Empowering <span>Nation</span></div>
+            </div>
+                    <!-- Add your logo image here -->
+                    <div style="width: 50px; height: 50px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">EN</div>
+                </div>
+                <div class="logo-text">Empowering <span>Nation</span></div>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../../index.html#about">About Us</a></li>
+                    <li><a href="../six-month-courses.html">6-Month Courses</a></li>
+                    <li><a href="../six-week-courses.html">6-Week Courses</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                    <li><a href="../contact.html#fees" class="btn">Calculate Fees</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Course Detail Section -->
+    <section class="course-detail" style="padding: 60px 0;">
+        <div class="container">
+            <a href="../six-month-courses.html" class="back-btn">Back to 6-Month Courses</a>
+            
+            <div class="course-header">
+                <h1>Life Skills Course</h1>
+                <div class="course-price">R1500</div>
+                <div class="course-duration">6 Months • Comprehensive Training</div>
+                <p class="course-tagline" style="font-size: 1.2rem; color: var(--dark); margin-top: 10px;">
+                    Essential skills for navigating daily life and achieving personal empowerment
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <!-- Life Skills Course Image -->
+                    <div style="height: 400px; background: linear-gradient(45deg, #4CAF50, #45a049); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; border-radius: 10px;">
+                        Life Skills Training Image
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <h3>Course Overview</h3>
+                    <p>This comprehensive Life Skills course is designed to provide domestic workers and gardeners with essential knowledge and practical skills to navigate daily life challenges, manage finances, understand their rights, and improve their quality of life.</p>
+                    
+                    <div class="enrollment-info">
+                        <h3 style="color: white;">📋 Next Class Starting Soon!</h3>
+                        <p><strong>Duration:</strong> 6 Months | <strong>Price:</strong> R1500</p>
+                        <p><strong>Schedule:</strong> Twice weekly evening classes</p>
+                        <a href="../contact.html" class="btn" style="background: white; color: var(--primary); margin-top: 15px;">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course Features -->
+            <div class="course-features">
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h4>Career Advancement</h4>
+                    <p>Improve employability and career opportunities</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h4>Financial Freedom</h4>
+                    <p>Learn money management and budgeting skills</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚖️</div>
+                    <h4>Know Your Rights</h4>
+                    <p>Understand labour laws and workers' rights</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h4>Personal Growth</h4>
+                    <p>Develop confidence and life management skills</p>
+                </div>
+            </div>
+
+            <!-- Detailed Course Content -->
+            <div class="benefits-list">
+                <h3 style="color: var(--primary); margin-bottom: 20px;">📚 Course Curriculum</h3>
+                
+                <div class="module-grid">
+                    <div class="module-card">
+                        <h4>🏦 Financial Literacy</h4>
+                        <ul style="margin-top: 10px;">
+                            <li>Opening and managing bank accounts</li>
+                            <li>Basic budgeting and savings</li>
+                            <li>Understanding banking services</li>
+                            <li>Financial goal setting</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>⚖️ Workers' Rights</h4>
+                        <ul style="margin-top: 10px;">
+                            <li>Basic Labour Relations Act</li>
+                            <li>Understanding employment contracts</li>
+                            <li>Workplace rights and responsibilities</li>
+                            <li>Handling workplace disputes</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>📝 Basic Literacy</h4>
+                        <ul style="margin-top: 10px;">
+                            <li>Reading and writing skills</li>
+                            <li>Filling out forms and applications</li>
+                            <li>Communication skills</li>
+                            <li>Understanding documents</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>🔢 Numeric Skills</h4>
+                        <ul style="margin-top: 10px;">
+                            <li>Basic arithmetic operations</li>
+                            <li>Money calculations</li>
+                            <li>Measurement understanding</li>
+                            <li>Budget calculations</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>💬 Communication Skills</h4>
+                        <ul style="margin-top: 10px;">
+                            <li>Effective verbal communication</li>
+                            <li>Professional interaction</li>
+                            <li>Conflict resolution</li>
+                            <li>Assertiveness training</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>🏠 Home Management</h4>
+                        <ul style="margin-top: 10px;">
+                            <li>Basic home safety</li>
+                            <li>Time management</li>
+                            <li>Household budgeting</li>
+                            <li>Resource management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Learning Outcomes -->
+            <div class="benefits-list">
+                <h3 style="color: var(--primary); margin-bottom: 20px;">🎯 What You Will Achieve</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px;">
+                    <div>
+                        <h4 style="color: var(--secondary);">Personal Development</h4>
+                        <ul>
+                            <li>Increased self-confidence and independence</li>
+                            <li>Better decision-making abilities</li>
+                            <li>Improved problem-solving skills</li>
+                            <li>Enhanced communication capabilities</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 style="color: var(--secondary);">Professional Growth</h4>
+                        <ul>
+                            <li>Understanding of workers' rights and protections</li>
+                            <li>Improved employability and career prospects</li>
+                            <li>Professional communication skills</li>
+                            <li>Ability to negotiate better working conditions</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 style="color: var(--secondary);">Financial Empowerment</h4>
+                        <ul>
+                            <li>Ability to manage personal finances effectively</li>
+                            <li>Understanding of banking and financial services</li>
+                            <li>Budgeting and savings skills</li>
+                            <li>Financial planning for the future</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Who Should Enroll -->
+            <div style="background: #e8f5e8; padding: 30px; border-radius: 10px; margin: 30px 0;">
+                <h3 style="color: var(--primary); margin-bottom: 15px;">👥 Perfect For:</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
+                    <div>
+                        <h4 style="color: var(--secondary);">Domestic Workers</h4>
+                        <p>Seeking to understand their rights and improve their financial management</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--secondary);">Gardeners</h4>
+                        <p>Looking to enhance their career opportunities and personal development</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--secondary);">Anyone Seeking</h4>
+                        <p>To improve their life skills and achieve greater personal independence</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div style="text-align: center; margin: 50px 0;">
+                <h3 style="color: var(--primary); margin-bottom: 20px;">Ready to Transform Your Life?</h3>
+                <p style="font-size: 1.1rem; margin-bottom: 25px;">Join our Life Skills course and take the first step towards personal and financial empowerment.</p>
+                <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                    <a href="../contact.html" class="btn" style="padding: 15px 30px;">Enroll Now - R1500</a>
+                    <a href="../contact.html#fees" class="btn" style="background: var(--primary); padding: 15px 30px;">Calculate All Fees</a>
+                    <a href="../six-month-courses.html" class="btn" style="background: transparent; border: 2px solid var(--secondary); color: var(--secondary); padding: 15px 30px;">View Other Courses</a>
+                </div>
+            </div>
+
+            <!-- Additional Information -->
+            <div style="background: #f8f9fa; padding: 25px; border-radius: 10px; margin-top: 30px;">
+                <h4 style="color: var(--primary); margin-bottom: 15px;">ℹ️ Additional Information</h4>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                    <div>
+                        <strong>📅 Schedule:</strong>
+                        <p>Monday & Wednesday<br>6:00 PM - 8:00 PM</p>
+                    </div>
+                    <div>
+                        <strong>📍 Locations:</strong>
+                        <p>Johannesburg Central<br>Soweto Campus<br>Alexandra Branch</p>
+                    </div>
+                    <div>
+                        <strong>📞 Contact:</strong>
+                        <p>(011) 5656 765<br>Empowerpreciousradebe@gmail.com</p>
+                    </div>
+                    <div>
+                        <strong>🎓 Certificate:</strong>
+                        <p>Upon successful completion of the course</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Empowering Nation</h3>
+                    <p>Where skills create opportunities. We provide practical training for domestic workers and gardeners to help them grow, earn more, and achieve their dreams.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../../index.html#about">About Us</a></li>
+                        <li><a href="../six-month-courses.html">6-Month Courses</a></li>
+                        <li><a href="../six-week-courses.html">6-Week Courses</a></li>
+                        <li><a href="../contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Email: Empowerpreciousradebe@gmail.com</li>
+                        <li>Phone: (011) 5656 765</li>
+                        <li>Johannesburg, South Africa</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>6-Month Courses</h3>
+                    <ul>
+                        <li><a href="first-aid.html">First Aid</a></li>
+                        <li><a href="sewing.html">Sewing</a></li>
+                        <li><a href="landscaping.html">Landscaping</a></li>
+                        <li><a href="life-skills.html">Life Skills</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2025 Empowering the Nation. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/script.js"></script>
+</body>
+</html>

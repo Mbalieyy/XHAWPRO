@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Empowering the Nation</title>
+    <meta name="description" content="Contact Empowering the Nation for skills training. Calculate course fees, find our venues, and get in touch with Precious Radebe.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="../img/empower logo.jpeg" alt="Empowering Nation Logo">
+                </div>
+                <div class="logo-text">Empowering <span>Nation</span></div>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../index.html#about">About Us</a></li>
+                    <li><a href="six-month-courses.html">6-Month Courses</a></li>
+                    <li><a href="six-week-courses.html">6-Week Courses</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="#fees" class="btn">Calculate Fees</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <a href="../index.html" class="back-btn">Back to Home</a>
+            <h2 class="section-title">Contact Us & Calculate Fees</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <strong>Phone:</strong><br>
+                                (011) 5656 765
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <strong>Email:</strong><br>
+                                Empowerpreciousradebe@gmail.com
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">👤</div>
+                            <div>
+                                <strong>Founder:</strong><br>
+                                Precious Radebe
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div>
+                                <strong>Operating Hours:</strong><br>
+                                Monday - Friday: 8:00 AM - 5:00 PM<br>
+                                Saturday: 9:00 AM - 1:00 PM
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3>Our Venues</h3>
+                    <div class="venue-list">
+                        <div class="venue-item">
+                            <strong>Johannesburg Central</strong><br>
+                            123 Education Street, Braamfontein<br>
+                            Johannesburg, 2001<br>
+                            <em>Near Wits University</em>
+                        </div>
+                        <div class="venue-item">
+                            <strong>Soweto Campus</strong><br>
+                            456 Empowerment Avenue, Orlando West<br>
+                            Soweto, 1804<br>
+                            <em>Next to Orlando Stadium</em>
+                        </div>
+                        <div class="venue-item">
+                            <strong>Alexandra Branch</strong><br>
+                            789 Skills Road, Alexandra<br>
+                            Johannesburg, 2090<br>
+                            <em>Close to Alex Mall</em>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px; padding: 20px; background-color: #f0f8f0; border-radius: 5px;">
+                        <h4>Why Choose Us?</h4>
+                        <ul style="margin-top: 10px;">
+                            <li>Affordable training programs</li>
+                            <li>Experienced instructors</li>
+                            <li>Practical hands-on learning</li>
+                            <li>Career support after graduation</li>
+                            <li>Flexible payment options</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 id="fees">Calculate Your Fees & Enroll</h3>
+                    <form id="fee-calculator">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="venue">Preferred Training Venue</label>
+                            <select id="venue" class="form-control">
+                                <option value="">Select a venue</option>
+                                <option value="jhb-central">Johannesburg Central</option>
+                                <option value="soweto">Soweto Campus</option>
+                                <option value="alexandra">Alexandra Branch</option>
+                            </select>
+                        </div>
+                        
+                        <div class="checkbox-group">
+                            <label>Select Courses: *</label>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="first-aid" name="courses" value="1500" data-name="First Aid (6 Months)">
+                                <label for="first-aid">First Aid (6 Months) - R1500</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="sewing" name="courses" value="1500" data-name="Sewing (6 Months)">
+                                <label for="sewing">Sewing (6 Months) - R1500</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="landscaping" name="courses" value="1500" data-name="Landscaping (6 Months)">
+                                <label for="landscaping">Landscaping (6 Months) - R1500</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="life-skills" name="courses" value="1500" data-name="Life Skills (6 Months)">
+                                <label for="life-skills">Life Skills (6 Months) - R1500</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="child-minding" name="courses" value="800" data-name="Child Minding (6 Weeks)">
+                                <label for="child-minding">Child Minding (6 Weeks) - R800</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="garden-maintenance" name="courses" value="800" data-name="Garden Maintenance (6 Weeks)">
+                                <label for="garden-maintenance">Garden Maintenance (6 Weeks) - R800</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="cooking" name="courses" value="800" data-name="Cooking (6 Weeks)">
+                                <label for="cooking">Cooking (6 Weeks) - R800</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Message (Optional)</label>
+                            <textarea id="message" class="form-control" rows="4" placeholder="Tell us about your goals or any questions..."></textarea>
+                        </div>
+                        
+                        <button type="button" id="calculate-btn" class="btn">Calculate Total Fees</button>
+                        <button type="submit" class="btn" style="background-color: var(--primary); margin-left: 10px;">Submit Enrollment</button>
+                    </form>
+                    
+                    <div id="fee-summary" class="fee-summary">
+                        <h4>Fee Summary</h4>
+                        <div id="fee-items"></div>
+                        <div class="fee-total">
+                            Total (including VAT): R<span id="total-fee">0.00</span>
+                        </div>
+                        <p style="margin-top: 15px; font-size: 0.9rem; color: #666;">
+                            <strong>Note:</strong> This is a quoted fee only. A consultant will contact you to confirm your booking and discuss payment options. 10% discount applied for 2 or more courses.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section style="background-color: #f9f9f9; padding: 50px 0;">
+        <div class="container">
+            <h2 class="section-title">Our Training Venues</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: var(--shadow);">
+                    <h3 style="color: var(--primary); margin-bottom: 15px;">Johannesburg Central</h3>
+                    <div style="height: 200px; background: #e9ecef; display: flex; align-items: center; justify-content: center; border-radius: 5px; margin-bottom: 15px;">
+                        [Map Location - Braamfontein]
+                    </div>
+                    <p><strong>Address:</strong> 123 Education Street, Braamfontein, Johannesburg, 2001</p>
+                    <p><strong>Features:</strong> Modern classrooms, practical training areas, computer lab</p>
+                </div>
+                
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: var(--shadow);">
+                    <h3 style="color: var(--primary); margin-bottom: 15px;">Soweto Campus</h3>
+                    <div style="height: 200px; background: #e9ecef; display: flex; align-items: center; justify-content: center; border-radius: 5px; margin-bottom: 15px;">
+                        [Map Location - Orlando West]
+                    </div>
+                    <p><strong>Address:</strong> 456 Empowerment Avenue, Orlando West, Soweto, 1804</p>
+                    <p><strong>Features:</strong> Community center, garden training area, childcare facility</p>
+                </div>
+                
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: var(--shadow);">
+                    <h3 style="color: var(--primary); margin-bottom: 15px;">Alexandra Branch</h3>
+                    <div style="height: 200px; background: #e9ecef; display: flex; align-items: center; justify-content: center; border-radius: 5px; margin-bottom: 15px;">
+                        [Map Location - Alexandra]
+                    </div>
+                    <p><strong>Address:</strong> 789 Skills Road, Alexandra, Johannesburg, 2090</p>
+                    <p><strong>Features:</strong> Practical workshop spaces, community library, meeting rooms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Empowering Nation</h3>
+                    <p>Where skills create opportunities. We provide practical training for domestic workers and gardeners to help them grow, earn more, and achieve their dreams.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#about">About Us</a></li>
+                        <li><a href="six-month-courses.html">6-Month Courses</a></li>
+                        <li><a href="six-week-courses.html">6-Week Courses</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Email: Empowerpreciousradebe@gmail.com</li>
+                        <li>Phone: (011) 5656 765</li>
+                        <li>Johannesburg, South Africa</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2025 Empowering the Nation. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
